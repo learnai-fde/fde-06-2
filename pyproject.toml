@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68,<76"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fde-06-2"
+version = "0.5.0"
+description = "Exact Decimal ROI, Total Cost of Ownership, payback, and sensitivity modeling"
+requires-python = ">=3.11"
+dependencies = ["pydantic==2.10.6"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
